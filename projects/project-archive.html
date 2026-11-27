@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore 32 documented software, hardware, Linux, Android, local AI, performance, and creative technology projects by Marcielo Pestcoe.">
+  <meta name="theme-color" content="#271b32">
+  <title>Project Archive — Marcielo Pestcoe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../extras.css">
+  <link rel="stylesheet" href="../projects.css">
+  <link rel="stylesheet" href="../liquid-theme.css?v=20261006-1">
+  <link rel="stylesheet" href="../site-uniform.css?v=20261021-1">
+  <link rel="stylesheet" href="project-archive.css?v=20261127-1">
+  <script src="../liquid-motion.js?v=20261006-1" defer></script>
+  <script src="project-archive.js?v=20261127-1" defer></script>
+</head>
+<body class="archive-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span>MP</span><b>Marcielo Pestcoe</b></a>
+    <nav aria-label="Project archive navigation">
+      <a href="#featured">Case studies</a>
+      <a href="#catalog">All projects</a>
+      <a href="#method">Method</a>
+      <a href="../index.html#projects">Portfolio projects</a>
+    </nav>
+    <a class="header-cta" href="../index.html">Portfolio home</a>
+  </header>
+
+  <main class="archive-main" id="main">
+    <section class="archive-hero">
+      <div>
+        <p class="eyebrow"><span class="pulse"></span> Project archive · Local-first engineering</p>
+        <h1>Built to understand.<br><em>Documented to share.</em></h1>
+        <p class="archive-lede">A working archive of software, hardware, Linux, Android, local AI, and performance projects. Each entry starts with a practical constraint and records the system built around it.</p>
+      </div>
+      <aside class="archive-summary" aria-label="Archive summary">
+        <div><strong>32</strong><span>documented workspaces</span></div>
+        <div><strong>6</strong><span>technical domains</span></div>
+        <div><strong>Local</strong><span>privacy-first by default</span></div>
+        <div><strong>Reversible</strong><span>changes designed for rollback</span></div>
+      </aside>
+    </section>
+
+    <section class="archive-section" id="featured">
+      <div class="archive-heading">
+        <div><p class="kicker">Selected case studies</p><h2>Problems turned<br>into working systems.</h2></div>
+        <p>These projects best represent the combination of support thinking, software development, constrained hardware, and clear operational documentation.</p>
+      </div>
+
+      <div class="featured-archive-grid">
+        <article class="archive-feature">
+          <p class="domain">Android · Sensors · Privacy</p>
+          <h3>DriveLedger</h3>
+          <dl><div><dt>Problem</dt><dd>Driving telemetry should remain useful without requiring an account or uploading location history.</dd></div><div><dt>Build</dt><dd>An on-device logger for GPS and motion sensors that derives harsh driving events, adds Arizona road context, and presents routes on OpenStreetMap.</dd></div></dl>
+          <ul class="archive-tags"><li>Android</li><li>Sensor fusion</li><li>Geospatial data</li><li>On-device storage</li></ul>
+        </article>
+
+        <article class="archive-feature">
+          <p class="domain">Local AI · Qt · Android</p>
+          <h3>LocalAI Phone &amp; Studio</h3>
+          <dl><div><dt>Problem</dt><dd>Local Ollama models needed one coherent experience across a Linux workstation and a lightweight phone client.</dd></div><div><dt>Build</dt><dd>A self-hosted chat service with SQLite history, pairing-token access, Android/WebView delivery, and a native Qt Quick desktop interface sharing the same data.</dd></div></dl>
+          <ul class="archive-tags"><li>Ollama</li><li>SQLite</li><li>Qt Quick</li><li>Authentication</li></ul>
+        </article>
+
+        <article class="archive-feature">
+          <p class="domain">Legacy Android · Networking</p>
+          <h3>Razer Hub Ecosystem</h3>
+          <dl><div><dt>Problem</dt><dd>An Android 4.1.2 phone needed modern, secure utility despite obsolete browser and TLS support.</dd></div><div><dt>Build</dt><dd>A phone hub with a simplified reader, updated trust store, local FTP, notes and alarms, plus separate desktop inbox and authenticated Codex bridge services.</dd></div></dl>
+          <ul class="archive-tags"><li>Legacy systems</li><li>TLS</li><li>FTP</li><li>Threat modeling</li></ul>
+        </article>
+
+        <article class="archive-feature">
+          <p class="domain">Embedded · BLE · USB HID</p>
+          <h3>Pico Input Controllers</h3>
+          <dl><div><dt>Problem</dt><dd>A phone needed to control computers as a keyboard, mouse, and media remote without depending on conventional desktop software.</dd></div><div><dt>Build</dt><dd>Bluetooth LE and router-free Wi-Fi implementations for the Pico 2 W, both presenting composite USB HID controls to the connected host.</dd></div></dl>
+          <ul class="archive-tags"><li>Raspberry Pi Pico</li><li>BLE</li><li>Wi-Fi AP</li><li>USB HID</li></ul>
+        </article>
+
+        <article class="archive-feature">
+          <p class="domain">Wearable UI · TypeScript</p>
+          <h3>Even Desktop Glance</h3>
+          <dl><div><dt>Problem</dt><dd>Smart glasses impose severe display and interaction constraints on terminal information.</dd></div><div><dt>Build</dt><dd>An encrypted, low-latency character interface, local Codex launcher, and small games designed around the Even Realities G2 display.</dd></div></dl>
+          <ul class="archive-tags"><li>TypeScript</li><li>Encryption</li><li>Wearable UI</li><li>Local services</li></ul>
+        </article>
+
+        <article class="archive-feature">
+          <p class="domain">Linux gaming · Validation</p>
+          <h3>ThinkPad P40 Performance Lab</h3>
+          <dl><div><dt>Problem</dt><dd>Games needed stable frame pacing on a dual-core CPU, 8 GB RAM, and a 2 GB Quadro GPU.</dd></div><div><dt>Build</dt><dd>Reversible profiles for five games, with hardware-aware render settings, careful preservation of saves and controls, and documented rollback paths.</dd></div></dl>
+          <ul class="archive-tags"><li>Profiling</li><li>Frame pacing</li><li>Proton</li><li>Rollback</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="archive-section" id="catalog">
+      <div class="archive-heading">
+        <div><p class="kicker">Complete catalog</p><h2>Explore by domain.</h2></div>
+        <p>Filter the archive without leaving the page. Entries are grouped by the primary skill they demonstrate.</p>
+      </div>
+
+      <div class="archive-toolbar" role="group" aria-label="Filter projects by domain">
+        <button class="archive-filter" type="button" data-archive-filter="all" aria-pressed="true">All 32</button>
+        <button class="archive-filter" type="button" data-archive-filter="applications" aria-pressed="false">Apps</button>
+        <button class="archive-filter" type="button" data-archive-filter="devices" aria-pressed="false">Devices</button>
+        <button class="archive-filter" type="button" data-archive-filter="linux" aria-pressed="false">Linux &amp; infrastructure</button>
+        <button class="archive-filter" type="button" data-archive-filter="performance" aria-pressed="false">Performance</button>
+        <button class="archive-filter" type="button" data-archive-filter="creative" aria-pressed="false">Creative &amp; learning</button>
+        <span class="archive-result" data-archive-result aria-live="polite">32 projects shown</span>
+      </div>
+
+      <div class="archive-catalog">
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>DriveLedger</h3><p>Private Android driving telemetry, route, and event logger.</p></article>
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>Razer Hub</h3><p>Legacy Android hub for reading, notes, alarms, FTP, and AI chat.</p></article>
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>Razer Phone Inbox</h3><p>Local desktop receiver for one-way phone messages.</p></article>
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>Razer Codex Bridge</h3><p>Authenticated local bridge between the phone hub and Codex CLI.</p></article>
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>LocalAI Phone</h3><p>Android and web interface for locally hosted Ollama models.</p></article>
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>LocalAI Studio</h3><p>Native Qt Quick desktop interface for the LocalAI service.</p></article>
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>QR Lens</h3><p>Continuous Linux webcam QR scanner with safe, deliberate link opening.</p></article>
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>Hand Mouse</h3><p>Vision-driven Hyprland cursor control with pinch clicking.</p></article>
+        <article class="catalog-card" data-project-domain="applications"><p class="domain">Applications</p><h3>Happy</h3><p>Safe arming and password rehearsal UI for a duress workflow.</p></article>
+
+        <article class="catalog-card" data-project-domain="devices"><p class="domain">Devices</p><h3>Pico BLE HID</h3><p>BLE-controlled composite USB keyboard, mouse, and media remote.</p></article>
+        <article class="catalog-card" data-project-domain="devices"><p class="domain">Devices</p><h3>Pico Wi-Fi HID</h3><p>Router-free mobile HID controller hosted directly by a Pico 2 W.</p></article>
+        <article class="catalog-card" data-project-domain="devices"><p class="domain">Devices</p><h3>Pico Tools</h3><p>Raspberry Pi Pico development and picotool workspace.</p></article>
+        <article class="catalog-card" data-project-domain="devices"><p class="domain">Devices</p><h3>Android Control</h3><p>Android control and screen-mirroring experiments.</p></article>
+        <article class="catalog-card" data-project-domain="devices"><p class="domain">Devices</p><h3>Even Desktop Glance</h3><p>Encrypted, low-latency terminal interface for Even Realities G2.</p></article>
+        <article class="catalog-card" data-project-domain="devices"><p class="domain">Devices</p><h3>Even Terminal G2</h3><p>Local Codex-connected launcher for the glasses terminal.</p></article>
+
+        <article class="catalog-card" data-project-domain="linux"><p class="domain">Linux &amp; infrastructure</p><h3>Media Idle Rule</h3><p>Playback-aware Omarchy screensaver and lock inhibitor.</p></article>
+        <article class="catalog-card" data-project-domain="linux"><p class="domain">Linux &amp; infrastructure</p><h3>Local n8n</h3><p>Localhost-only Docker automation environment.</p></article>
+        <article class="catalog-card" data-project-domain="linux"><p class="domain">Linux &amp; infrastructure</p><h3>Windows USB</h3><p>Windows installation-media and Ventoy workspace.</p></article>
+        <article class="catalog-card" data-project-domain="linux"><p class="domain">Linux &amp; infrastructure</p><h3>Rufus</h3><p>Local source workspace for the bootable USB utility.</p></article>
+
+        <article class="catalog-card" data-project-domain="performance"><p class="domain">Performance</p><h3>Borderlands 2 P40</h3><p>Reversible graphics profile for the ThinkPad P40.</p></article>
+        <article class="catalog-card" data-project-domain="performance"><p class="domain">Performance</p><h3>Borderlands 2 Lab</h3><p>Earlier general performance-tuning workspace.</p></article>
+        <article class="catalog-card" data-project-domain="performance"><p class="domain">Performance</p><h3>Doom 3 BFG P40</h3><p>Visual-preserving 720p profile for constrained graphics hardware.</p></article>
+        <article class="catalog-card" data-project-domain="performance"><p class="domain">Performance</p><h3>Prototype P40</h3><p>Frame-sensitive profile with an input polling performance fix.</p></article>
+        <article class="catalog-card" data-project-domain="performance"><p class="domain">Performance</p><h3>Risk of Rain 2 P40</h3><p>Render-scale, effects, cleanup, and focused mod profile.</p></article>
+        <article class="catalog-card" data-project-domain="performance"><p class="domain">Performance</p><h3>Warframe P40</h3><p>DX11 render-scale and frame-pacing profile.</p></article>
+
+        <article class="catalog-card" data-project-domain="creative"><p class="domain">Creative &amp; learning</p><h3>Spotvis</h3><p>Rust terminal Spotify visualizer with lyrics and ASCII cover art.</p></article>
+        <article class="catalog-card" data-project-domain="creative"><p class="domain">Creative &amp; learning</p><h3>Timer</h3><p>Rust terminal clock, alarm, stopwatch, and countdown.</p></article>
+        <article class="catalog-card" data-project-domain="creative"><p class="domain">Creative &amp; learning</p><h3>Techgore Screensavers</h3><p>Twenty-six original literary and game-inspired terminal scenes.</p></article>
+        <article class="catalog-card" data-project-domain="creative"><p class="domain">Creative &amp; learning</p><h3>GBARoms</h3><p>Collection of small Game Boy Advance assembly programs.</p></article>
+        <article class="catalog-card" data-project-domain="creative"><p class="domain">Creative &amp; learning</p><h3>IT Portfolio Website</h3><p>Framework-free professional portfolio, tools, labs, and graphics demos.</p></article>
+        <article class="catalog-card" data-project-domain="creative"><p class="domain">Creative &amp; learning</p><h3>Investment Research Site</h3><p>Web project for organizing investment and market research.</p></article>
+        <article class="catalog-card" data-project-domain="creative"><p class="domain">Creative &amp; learning</p><h3>Tries</h3><p>Retained experimental workspace awaiting a stable public description.</p></article>
+      </div>
+    </section>
+
+    <section class="archive-section" id="method">
+      <div class="archive-heading">
+        <div><p class="kicker">Working method</p><h2>Support discipline<br>applied to development.</h2></div>
+        <p>The same habits that make technical support reliable also make personal engineering projects easier to operate, explain, and improve.</p>
+      </div>
+      <div class="method-grid">
+        <article><p>Start with the user, device, or workflow constraint.</p></article>
+        <article><p>Collect evidence before choosing a fix or architecture.</p></article>
+        <article><p>Build the smallest useful system and keep sensitive data local.</p></article>
+        <article><p>Validate behavior on the real target hardware.</p></article>
+        <article><p>Document operation, limitations, and a rollback path.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="archive-footer">
+    <p>© 2026 Marcielo Pestcoe</p>
+    <p>Built with HTML, CSS, and careful documentation.</p>
+    <a href="../index.html">Return to portfolio</a>
+  </footer>
+</body>
+</html>
